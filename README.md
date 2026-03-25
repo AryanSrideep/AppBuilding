@@ -29,6 +29,7 @@
         <h2 style="margin:0; font-size: 18px;">CBSE Master Pro</h2>
     </div>
     <header>
+        <img src="StudyApp.png" class="logo-box">
         <button id="backBtn" class="btn-back hidden" onclick="router.goBack()">← Back</button>
         <h1 id="viewTitle">Dashboard</h1>
         <p id="viewSubtext">Welcome back, Student</p>
